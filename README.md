@@ -8,8 +8,8 @@
 
 ### 🚀 Neler Yapıyorum?
 - 🌐 **Web Geliştirme:** Şu an HTML5 ve CSS3 üzerinde uzmanlaşıyorum.
-- 🍔 **Aktif Proje:** Bir burger restoranı için modern bir web sitesi hazırlıyorum.
-- 📐 **UI/UX:** Tasarımlarımı Figma ve Adobe araçlarıyla hayata geçiriyorum.
+
+- 📐 **UI/UX:** Tasarımlarımı Adobe araçlarıyla hayata geçiriyorum.
 
 ---
 
